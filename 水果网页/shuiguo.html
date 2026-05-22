@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水果介绍页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+        }
+        
+        .fruit-box {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .fruit-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .fruit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .fruit-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .fruit-info {
+            padding: 15px;
+        }
+        
+        .fruit-info h2 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .fruit-info p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 768px) {
+            .fruit-box {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .fruit-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍎 水果介绍</h1>
+        <div class="fruit-box">
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1560806674-d257cac6e4ee?w=400" alt="苹果">
+                <div class="fruit-info">
+                    <h2>苹果</h2>
+                    <p>苹果是一种营养丰富的水果，富含维生素C和纤维素。具有美容养颜、增强免疫力的功效。</p>
+                </div>
+            </div>
+            
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1582979865291-a8d7d22e1eed?w=400" alt="香蕉">
+                <div class="fruit-info">
+                    <h2>香蕉</h2>
+                    <p>香蕉含有丰富的钾元素和维生素B6，能提供能量，促进消化，是运动员的最佳选择。</p>
+                </div>
+            </div>
+            
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1557801132-c3a52f3a00ba?w=400" alt="草莓">
+                <div class="fruit-info">
+                    <h2>草莓</h2>
+                    <p>草莓富含抗氧化物质和维生素C，味道酸甜可口，具有美容护肤和延缓衰老的作用。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script>
+const fruits = [
+    { name: '苹果', description: '苹果是一种营养丰富的水果，富含维生素C和纤维素。具有美容养颜、增强免疫力的功效。', image: 'https://images.unsplash.com/photo-1560806674-d257cac6e4ee?w=400' },
+    { name: '香蕉', description: '香蕉含有丰富的钾元素和维生素B6，能提供能量，促进消化，是运动员的最佳选择。', image: 'https://images.unsplash.com/photo-1582979865291-a8d7d22e1eed?w=400' },
+    { name: '草莓', description: '草莓富含抗氧化物质和维生素C，味道酸甜可口，具有美容护肤和延缓衰老的作用。', image: 'https://images.unsplash.com/photo-1557801132-c3a52f3a00ba?w=400' },
+    { name: '橙子', description: '橙子含有丰富的维生素C，能增强免疫力，美白肌肤，还有助于消化。', image: 'https://images.unsplash.com/photo-1599599810694-b5ac4dd33c4f?w=400' },
+    { name: '葡萄', description: '葡萄含有多种抗氧化成分，能预防心脑血管疾病，具有补血益气的功效。', image: 'https://images.unsplash.com/photo-1585518419759-13ab832e3b22?w=400' },
+    { name: '西瓜', description: '西瓜水分充足，清热解暑，含有丰富的维生素和矿物质，夏季解渴的最佳选择。', image: 'https://images.unsplash.com/photo-1588003822410-e2b7b46c36d4?w=400' },
+    { name: '芒果', description: '芒果营养丰富，富含胡萝卜素和维生素C，具有健脾益胃和降低胆固醇的作用。', image: 'https://images.unsplash.com/photo-1585864299861-351cbc2f0e51?w=400' },
+    { name: '樱桃', description: '樱桃果肉厚实多汁，含有多种维生素，能补气益血，提高身体免疫力。', image: 'https://images.unsplash.com/photo-1599599810539-204c89f23ccc?w=400' },
+    { name: '柠檬', description: '柠檬含有丰富的柠檬酸和维生素C，能美白肌肤，促进消化和新陈代谢。', image: 'https://images.unsplash.com/photo-1580959375944-abd7e991f971?w=400' }
+];
+
+const fruitBox = document.querySelector('.fruit-box');
+fruitBox.innerHTML = fruits.map(fruit => `
+    <div class="fruit-card">
+        <img src="${fruit.image}" alt="${fruit.name}">
+        <div class="fruit-info">
+            <h2>${fruit.name}</h2>
+            <p>${fruit.description}</p>
+        </div>
+    </div>
+`).join('');
+</script>
